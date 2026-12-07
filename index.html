@@ -1195,6 +1195,7 @@
         edition: 'silver',
         editionLabel: 'Platinum Silver',
         image: 'club_de_nuit_intense_man.jpeg',
+        imageAlts: ['1796645121447_club_de_nuit_intense_man.jpeg', 'club-de-nuit-intense-man.jpg'],
         fullPrice: 320,
         price5: 35,
         price10: 60,
@@ -1208,6 +1209,7 @@
         edition: 'gold',
         editionLabel: 'Royal Gold',
         image: 'liquid_brun_french_avenue.jpeg',
+        imageAlts: ['1796645121446_asad_bourbon.jpeg', 'liquid_brun.jpeg', 'liquid-brun.jpg'],
         fullPrice: 420,
         price5: 45,
         price10: 75,
@@ -1221,6 +1223,7 @@
         edition: 'gold',
         editionLabel: 'Royal Gold',
         image: 'supremacy_collectors_edition_frasco.jpeg',
+        imageAlts: ['1796645121447_supremacy_collectors_edition_frasco.jpeg', 'supremacy-collectors-edition.jpg'],
         fullPrice: 680,
         price5: 65,
         price10: 120,
@@ -1234,6 +1237,7 @@
         edition: 'silver',
         editionLabel: 'Platinum Silver',
         image: 'rayhaan_aquatica.jpeg',
+        imageAlts: ['1796645121447_rayhaan_aquatica.jpeg', 'rayhaan-aquatica.jpg'],
         fullPrice: 320,
         price5: 35,
         price10: 60,
@@ -1247,6 +1251,7 @@
         edition: 'gold',
         editionLabel: 'Royal Gold',
         image: 'hawas_kobra.jpeg',
+        imageAlts: ['1796645121447_hawas_kobra.jpeg', 'hawas-kobra.jpg'],
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1260,6 +1265,7 @@
         edition: 'silver',
         editionLabel: 'Platinum Silver',
         image: 'hawas_black.jpeg',
+        imageAlts: ['1796645121447_hawas_black.jpeg', 'hawas-black.jpg'],
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1273,6 +1279,7 @@
         edition: 'gold',
         editionLabel: 'Royal Gold',
         image: 'asad_bourbon_lattafa.jpeg',
+        imageAlts: ['asad-bourbon.jpg'],
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1286,6 +1293,7 @@
         edition: 'silver',
         editionLabel: 'Platinum Silver',
         image: 'attar_al_wesal.jpeg',
+        imageAlts: ['1796645121447_attar_al_wesal.jpeg', 'attar-al-wesal.jpg'],
         fullPrice: 280,
         price5: 32,
         price10: 55,
@@ -1313,6 +1321,18 @@
       notes: p.subtitle,
       priceLabel: 'A partir de ' + formatBRL(p.price5 ?? p.price10)
     }));
+
+    /* Tenta nomes alternativos de arquivo quando uma foto não carrega */
+    document.addEventListener('error', (e) => {
+      const el = e.target;
+      if (!el || el.tagName !== 'IMG') return;
+      const file = decodeURIComponent((el.getAttribute('src') || '').split('/').pop());
+      const p = PERFUMES_DATA.find(x => x.image === file || (x.imageAlts || []).includes(file));
+      if (!p) return;
+      const all = [p.image, ...(p.imageAlts || [])];
+      const next = all[all.indexOf(file) + 1];
+      if (next) el.src = next;
+    }, true);
 
     function formatBRL(value) {
       return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
