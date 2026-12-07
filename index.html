@@ -542,21 +542,21 @@
 
               <!-- Moldura Cinematográfica da Imagem Real -->
               <div class="relative rounded-2xl overflow-hidden border border-white/15 aspect-square bg-obsidian-950 group">
-                <img id="hero-campaign-image" src="club de nuit intense man.jpeg" alt="Club de Nuit Intense Man Armaf - Decant Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
+                <img id="hero-campaign-image" src="blacksline.jpeg" alt="Black Line — Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105" fetchpriority="high">
                 <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-obsidian-950 via-obsidian-950/75 to-transparent pointer-events-none"></div>
                 
                 <!-- Selo Flutuante sobre a Foto -->
                 <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-3">
                   <div class="text-left">
                     <p id="hero-bottle-notes" class="text-[10px] uppercase tracking-[0.18em] theme-text font-semibold">
-                      Armaf
+                      LINHA EXCLUSIVA
                     </p>
                     <h2 id="hero-bottle-title" class="font-display text-lg sm:text-2xl font-bold text-white leading-tight">
-                      Club de Nuit Intense Man
+                      BLACKS LINE
                     </h2>
                   </div>
-                  <span id="hero-bottle-price" class="font-display text-sm sm:text-base font-bold theme-text-light bg-obsidian-950/90 px-3 py-1.5 rounded-xl theme-border border shrink-0">
-                    A partir de R$ 35,00
+                  <span id="hero-bottle-price" class="font-display text-[10px] sm:text-xs uppercase tracking-wider font-bold theme-text-light bg-obsidian-950/90 px-3 py-2 rounded-xl theme-border border shrink-0">
+                    HEAP PARFUM
                   </span>
                 </div>
               </div>
@@ -564,10 +564,10 @@
               <!-- Rodapé de Ação Direta -->
               <div class="mt-4 grid grid-cols-2 gap-3">
                 <button id="hero-quick-inspect" type="button" class="py-3 px-4 rounded-xl border border-white/15 text-xs uppercase tracking-widest text-silver-light hover:bg-white/5 transition-all font-medium">
-                  Ver Detalhes
+                  Explorar Coleção
                 </button>
                 <button id="hero-quick-buy" type="button" class="py-3 px-4 rounded-xl btn-theme-primary text-xs uppercase">
-                  Adquirir Decant 5ml
+                  Falar com Consultor
                 </button>
               </div>
             </div>
@@ -1301,12 +1301,22 @@
       }
     ];
 
+    function loadSavedCart() {
+      try {
+        const saved = JSON.parse(localStorage.getItem('heap_parfum_cart') || '[]');
+        return Array.isArray(saved) ? saved : [];
+      } catch (error) {
+        console.warn('Sacola salva inválida; iniciando uma sacola vazia.', error);
+        return [];
+      }
+    }
+
     const state = {
       heroMode: localStorage.getItem('heap_parfum_theme') || 'gold',
       heroSlideIndex: 0,
       activeFilter: 'all',
       searchQuery: '',
-      cart: JSON.parse(localStorage.getItem('heap_parfum_cart')) || [],
+      cart: loadSavedCart(),
       couponApplied: false,
       whatsappPhone: '5598985449915',
       quizStep: 0,
@@ -1314,13 +1324,22 @@
       activeInfographic: 'porquecomprar.jpeg'
     };
 
-    const HERO_SLIDES = PERFUMES_DATA.filter(p => p.featured).slice(0, 2).map(p => ({
-      perfumeId: p.id,
-      image: p.image,
-      title: p.name,
-      notes: p.subtitle,
-      priceLabel: 'A partir de ' + formatBRL(p.price5 ?? p.price10)
-    }));
+    const HERO_SLIDES = [
+      {
+        image: 'blacksline.jpeg',
+        title: 'BLACKS LINE',
+        notes: 'LINHA EXCLUSIVA',
+        label: 'HEAP PARFUM',
+        alt: 'Black Line — Heap Parfum'
+      },
+      {
+        image: 'heap perfum].jpeg',
+        title: 'HEAP PARFUM',
+        notes: 'IDENTIDADE E CURADORIA OLFATIVA',
+        label: 'ESSÊNCIA QUE DEFINE VOCÊ',
+        alt: 'Heap Parfum — identidade da marca'
+      }
+    ];
 
     /* Se uma foto não carrega, tenta outras combinações de pasta, nome e extensão */
     function imageCandidates(p) {
@@ -1408,8 +1427,10 @@
     }
 
     function updateHeroSlide(index) {
+      index = Number.isInteger(index) ? ((index % HERO_SLIDES.length) + HERO_SLIDES.length) % HERO_SLIDES.length : 0;
       state.heroSlideIndex = index;
       const slide = HERO_SLIDES[index];
+      if (!slide) return;
 
       const imgEl = document.getElementById('hero-campaign-image');
       const titleEl = document.getElementById('hero-bottle-title');
@@ -1427,7 +1448,8 @@
       }
       if (titleEl) titleEl.textContent = slide.title;
       if (notesEl) notesEl.textContent = slide.notes;
-      if (priceEl) priceEl.textContent = slide.priceLabel;
+      if (priceEl) priceEl.textContent = slide.label;
+      if (imgEl) imgEl.alt = slide.alt;
 
       const activePill = 'btn-theme-primary';
       const inactivePill = 'bg-white/10 text-silver hover:text-white';
@@ -1435,8 +1457,14 @@
       if (slideBtn0) slideBtn0.className = `px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider font-bold transition-all ${index === 0 ? activePill : inactivePill}`;
       if (slideBtn1) slideBtn1.className = `px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider font-bold transition-all ${index === 1 ? activePill : inactivePill}`;
 
-      document.getElementById('hero-quick-inspect').onclick = () => openPerfumeModal(slide.perfumeId);
-      document.getElementById('hero-quick-buy').onclick = () => addToCart(slide.perfumeId, 5);
+      document.getElementById('hero-quick-inspect').onclick = () => {
+        document.getElementById('colecoes')?.scrollIntoView({ behavior: 'smooth' });
+      };
+      document.getElementById('hero-quick-buy').onclick = () => {
+        const phone = state.whatsappPhone;
+        const message = encodeURIComponent('Olá! Gostaria de conhecer melhor a Heap Parfum e suas fragrâncias.');
+        window.open(`https://wa.me/${phone}?text=${message}`, '_blank', 'noopener,noreferrer');
+      };
     }
 
     /**
