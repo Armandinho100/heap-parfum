@@ -432,7 +432,7 @@
     <!-- Barra de Busca Expansível -->
     <div id="quick-search-bar" class="hidden border-t border-white/10 bg-obsidian-900/95 px-4 py-3">
       <div class="max-w-3xl mx-auto flex items-center gap-3">
-        <input id="navbar-search-input" type="text" placeholder="Pesquisar por Hawas Black, Hacivat, Liquid Brun, Althaïr, Aventus..." class="w-full bg-obsidian-800 border border-white/15 rounded-full px-5 py-2.5 text-sm text-white placeholder-silver/50 focus:outline-none focus:border-gold">
+        <input id="navbar-search-input" type="text" placeholder="Pesquisar por perfume ou marca..." class="w-full bg-obsidian-800 border border-white/15 rounded-full px-5 py-2.5 text-sm text-white placeholder-silver/50 focus:outline-none focus:border-gold">
         <button id="btn-close-search" type="button" class="text-xs uppercase tracking-widest text-silver hover:text-white px-3 py-2">Fechar</button>
       </div>
     </div>
@@ -528,7 +528,7 @@
               <!-- Cabeçalho da Vitrine -->
               <div class="flex items-center justify-between gap-2 mb-3 px-1">
                 <span id="hero-bottle-badge" class="px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.2em] font-bold theme-badge">
-                  Royal Gold • Decants 5ml & 10ml
+                  Heap Parfum • Decants 5ml & 10ml
                 </span>
                 <div class="flex items-center gap-1.5">
                   <button id="hero-slide-0" type="button" class="px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider font-bold btn-theme-primary transition-all">
@@ -541,22 +541,22 @@
               </div>
 
               <!-- Moldura Cinematográfica da Imagem Real -->
-              <div class="relative rounded-2xl overflow-hidden border border-white/15 aspect-[4/3] bg-obsidian-950 group">
-                <img id="hero-campaign-image" src="blacksline.jpeg" alt="Hawas Black e Nishane Hacivat - Decant 5ml Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
+              <div class="relative rounded-2xl overflow-hidden border border-white/15 aspect-square bg-obsidian-950 group">
+                <img id="hero-campaign-image" src="imagens/club-de-nuit-intense-man.jpg" alt="Club de Nuit Intense Man Armaf - Decant Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
                 <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-obsidian-950 via-obsidian-950/75 to-transparent pointer-events-none"></div>
                 
                 <!-- Selo Flutuante sobre a Foto -->
                 <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-3">
                   <div class="text-left">
                     <p id="hero-bottle-notes" class="text-[10px] uppercase tracking-[0.18em] theme-text font-semibold">
-                      Bergamota • Abacaxi & Figo • Madeiras
+                      Armaf
                     </p>
                     <h2 id="hero-bottle-title" class="font-display text-lg sm:text-2xl font-bold text-white leading-tight">
-                      Hawas Black & Hacivat
+                      Club de Nuit Intense Man
                     </h2>
                   </div>
                   <span id="hero-bottle-price" class="font-display text-sm sm:text-base font-bold theme-text-light bg-obsidian-950/90 px-3 py-1.5 rounded-xl theme-border border shrink-0">
-                    A partir de R$ 59,90
+                    A partir de R$ 35,00
                   </span>
                 </div>
               </div>
@@ -564,7 +564,7 @@
               <!-- Rodapé de Ação Direta -->
               <div class="mt-4 grid grid-cols-2 gap-3">
                 <button id="hero-quick-inspect" type="button" class="py-3 px-4 rounded-xl border border-white/15 text-xs uppercase tracking-widest text-silver-light hover:bg-white/5 transition-all font-medium">
-                  Notas & Pirâmide
+                  Ver Detalhes
                 </button>
                 <button id="hero-quick-buy" type="button" class="py-3 px-4 rounded-xl btn-theme-primary text-xs uppercase">
                   Adquirir Decant 5ml
@@ -719,12 +719,12 @@
         
         <!-- Cabeçalho da Seção -->
         <div class="text-center max-w-3xl mx-auto reveal">
-          <span class="text-xs uppercase tracking-[0.32em] text-silver/70">Curadoria Imperial • 5 ML & 10 ML</span>
+          <span class="text-xs uppercase tracking-[0.32em] text-silver/70">Heap Parfum • Curadoria Olfativa</span>
           <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-3">
-            Coleções <span class="text-gold-metallic">Black & Gold</span> e <span class="text-silver-metallic">Black & Silver</span>
+            Uma Experiência <span class="text-gold-metallic">Olfativa.</span><br class="hidden sm:block"> Uma Curadoria <span class="text-silver-metallic">Exclusiva.</span>
           </h2>
           <p class="mt-4 text-sm sm:text-base text-silver/75 leading-relaxed">
-            Escolha entre nossos decants de <strong>5 ML (~50 borrifadas)</strong> ou <strong>10 ML (~100 borrifadas)</strong>. Frascos de vidro cristalino com borrifador de alta precisão e rótulo exclusivo Heap Parfum.
+            Fragrâncias selecionadas em decants de <strong>5 ML</strong> e <strong>10 ML</strong>. Descubra sua essência antes de investir no frasco completo.
           </p>
         </div>
 
@@ -732,27 +732,11 @@
         <div class="mt-12 flex flex-col lg:flex-row items-center justify-between gap-4 bg-obsidian-850/85 p-4 rounded-2xl border border-white/10 reveal">
           
           <!-- Botões de Filtro -->
-          <div id="filter-buttons" class="flex flex-wrap items-center justify-center gap-2" role="tablist" aria-label="Filtrar perfumes">
-            <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-semibold bg-white text-obsidian-950 transition-all">
-              Todos (6)
-            </button>
-            <button type="button" data-filter="gold" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-semibold border border-gold/30 text-gold hover:bg-gold/10 transition-all">
-              Royal Gold
-            </button>
-            <button type="button" data-filter="silver" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-semibold border border-silver/30 text-silver-light hover:bg-silver/10 transition-all">
-              Platinum Silver
-            </button>
-            <button type="button" data-filter="masculino" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-semibold border border-white/10 text-silver/80 hover:text-white transition-all">
-              Masculino
-            </button>
-            <button type="button" data-filter="compartilhavel" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-semibold border border-white/10 text-silver/80 hover:text-white transition-all">
-              Compartilhável
-            </button>
-          </div>
+          <div id="filter-buttons" class="flex flex-wrap items-center justify-center gap-2" role="tablist" aria-label="Filtrar por marca"></div>
 
           <!-- Campo de Busca no Catálogo -->
           <div class="relative w-full lg:w-72">
-            <input id="catalog-search" type="text" placeholder="Buscar Hawas, Liquid Brun, Aventus..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-obsidian-900 border border-white/10 text-xs text-white placeholder-silver/50 focus:outline-none focus:border-gold transition-colors">
+            <input id="catalog-search" type="text" placeholder="Buscar perfume ou marca..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-obsidian-900 border border-white/10 text-xs text-white placeholder-silver/50 focus:outline-none focus:border-gold transition-colors">
             <svg class="w-4 h-4 text-silver/60 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
               <circle cx="11" cy="11" r="7"></circle>
               <path stroke-linecap="round" d="M20 20l-3.5-3.5"></path>
@@ -1037,10 +1021,10 @@
         <div class="text-center md:text-left">
           <h4 class="font-display text-sm font-bold uppercase tracking-[0.2em] theme-text mb-4">Coleções</h4>
           <ul class="space-y-2.5 text-xs text-silver/75">
-            <li><a href="#colecoes" onclick="applyQuickFilter('gold')" class="hover:text-white transition-colors">Linha Royal Gold</a></li>
-            <li><a href="#colecoes" onclick="applyQuickFilter('silver')" class="hover:text-white transition-colors">Linha Platinum Silver</a></li>
-            <li><a href="#colecoes" onclick="applyQuickFilter('masculino')" class="hover:text-white transition-colors">Fragrâncias Masculinas</a></li>
-            <li><a href="#colecoes" onclick="applyQuickFilter('compartilhavel')" class="hover:text-white transition-colors">Compartilháveis / Nicho</a></li>
+            <li><a href="#colecoes" onclick="applyQuickFilter('all')" class="hover:text-white transition-colors">Curadoria Completa</a></li>
+            <li><a href="#colecoes" onclick="applyQuickFilter('Rasasi')" class="hover:text-white transition-colors">Rasasi</a></li>
+            <li><a href="#colecoes" onclick="applyQuickFilter('Armaf')" class="hover:text-white transition-colors">Armaf</a></li>
+            <li><a href="#colecoes" onclick="applyQuickFilter('Lattafa')" class="hover:text-white transition-colors">Lattafa</a></li>
           </ul>
         </div>
 
@@ -1198,143 +1182,114 @@
      * CATÁLOGO OFICIAL HEAP PARFUM (DECANTS 5ML & 10ML)
      */
     const PERFUMES_DATA = [
+      /* Para adicionar um perfume: copie um bloco, mude os dados e coloque a foto em imagens/.
+         brand = marca (vira filtro automático) | edition: 'gold' ou 'silver' (cor de destaque do card)
+         fullPrice = frasco completo | price5 / price10 = decants (10 ml opcional: use null)
+         featured: true = aparece no destaque da página inicial (máx. 2)
+         Opcionais: description, shortNotes, family, pyramid {top,heart,base}, longevity, projection */
       {
-        id: 'hawas-black-hacivat',
-        name: 'Hawas Black & Hacivat',
-        subtitle: 'Rasasi & Nishane Istanbul',
-        edition: 'gold',
-        editionLabel: 'Royal Gold',
-        gender: 'masculino',
-        genderLabel: 'Masculino',
-        concentration: 'Extrait de Parfum • Decant',
-        family: 'Chipre Amadeirado Frutado',
-        image: 'blacksline.jpeg',
-        price5: 59.90,
-        price10: 109.90,
-        shortNotes: 'Bergamota • Abacaxi & Figo • Musgo & Madeiras',
-        description: 'Duas essências icônicas em uma assinatura memorável. A potência fresca e amadeirada de Hawas Black aliada à sofisticação turca de Nishane Hacivat.',
-        pyramid: {
-          top: ['Bergamota Fresca', 'Abacaxi Suculento', 'Toranja & Melão'],
-          heart: ['Figo Maduro', 'Jasmim Branco', 'Patchouli & Cedro'],
-          base: ['Musgo de Carvalho', 'Madeiras Nobres', 'Âmbar Cinzento']
-        },
-        longevity: 96,
-        projection: 94
-      },
-      {
-        id: 'liquid-brun-althair',
-        name: 'Liquid Brun & Althaïr',
-        subtitle: 'French Avenue & Parfums de Marly',
-        edition: 'gold',
-        editionLabel: 'Royal Gold',
-        gender: 'masculino',
-        genderLabel: 'Masculino',
-        concentration: 'Eau de Parfum • Decant',
-        family: 'Oriental Baunilha Especiado',
-        image: 'heap perfum].jpeg',
-        price5: 64.90,
-        price10: 119.90,
-        shortNotes: 'Baunilha Bourbon • Canela • Avelã & Pralinê',
-        description: 'Calor envolvente e opulência dourada. O encontro sedutor da baunilha bourbon cremosa com especiarias quentes, pralinê de avelã e madeira guaiac.',
-        pyramid: {
-          top: ['Canela do Ceilão', 'Cardamomo', 'Flor de Laranjeira & Bergamota'],
-          heart: ['Baunilha Bourbon', 'Resina Elemi', 'Avelã Torrada'],
-          base: ['Pralinê & Chocolate Amargo', 'Ambroxan', 'Madeira Guaiac & Almíscar']
-        },
-        longevity: 97,
-        projection: 93
-      },
-      {
-        id: 'cdni-creed-aventus',
-        name: 'Club de Nuit & Aventus',
-        subtitle: 'Armaf Intense Man & Creed',
+        id: 'club-de-nuit-intense-man',
+        name: 'Club de Nuit Intense Man',
+        brand: 'Armaf',
+        subtitle: 'Armaf',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        gender: 'masculino',
-        genderLabel: 'Masculino',
-        concentration: 'Parfum • Decant',
-        family: 'Frutado Esfumaçado Amadeirado',
-        image: 'black.jpeg',
-        price5: 54.90,
-        price10: 99.90,
-        shortNotes: 'Abacaxi Defumado • Groselha Preta • Bétula',
-        description: 'O DNA mais elogiado da perfumaria mundial. Abertura vibrante de abacaxi e groselha preta sobre uma base masculina de madeira de bétula defumada e almíscar.',
-        pyramid: {
-          top: ['Abacaxi Grego', 'Groselha Preta', 'Bergamota & Maçã'],
-          heart: ['Madeira de Bétula', 'Patchouli', 'Jasmim Marroquino & Rosa'],
-          base: ['Almíscar Branco', 'Musgo de Carvalho', 'Âmbar Cinzento & Baunilha']
-        },
-        longevity: 95,
-        projection: 95
+        image: 'imagens/club-de-nuit-intense-man.jpg',
+        fullPrice: 320,
+        price5: 35,
+        price10: 60,
+        featured: true
       },
       {
-        id: 'liquid-brun-edition',
-        name: 'Liquid Brun Signature',
-        subtitle: 'Edição Especial Decant',
+        id: 'liquid-brun',
+        name: 'Liquid Brun',
+        brand: 'French Avenue',
+        subtitle: 'French Avenue',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        gender: 'compartilhavel',
-        genderLabel: 'Compartilhável',
-        concentration: 'Eau de Parfum • Decant',
-        family: 'Âmbar Amadeirado Gourmand',
-        image: 'comprar.jpeg',
-        price5: 49.90,
-        price10: 89.90,
-        shortNotes: 'Avelã • Âmbar Dourado • Baunilha & Especiarias',
-        description: 'A experiência definitiva de perfumaria gourmand sofisticada. Ideal para noites frias, encontros e momentos onde elegância e conforto se encontram.',
-        pyramid: {
-          top: ['Bergamota', 'Cardamomo Especiado', 'Canela'],
-          heart: ['Baunilha Cremosa', 'Resina de Âmbar', 'Flor de Laranjeira'],
-          base: ['Avelã Caramelizada', 'Madeiras Secas', 'Almíscar Sedoso']
-        },
-        longevity: 95,
-        projection: 91
+        image: 'imagens/liquid-brun.jpg',
+        fullPrice: 420,
+        price5: 45,
+        price10: 75,
+        featured: false
       },
       {
-        id: 'hawas-black-edition',
-        name: 'Hawas Black Rasasi',
-        subtitle: 'Edição Imperial Black',
-        edition: 'silver',
-        editionLabel: 'Platinum Silver',
-        gender: 'masculino',
-        genderLabel: 'Masculino',
-        concentration: 'Eau de Parfum • Decant',
-        family: 'Amadeirado Cítrico Aromático',
-        image: 'porquecomprar.jpeg',
-        price5: 49.90,
-        price10: 89.90,
-        shortNotes: 'Toranja • Patchouli • Musgo de Carvalho',
-        description: 'Frescor cortante e profundidade terrosa. Hawas Black entrega presença executiva impecável com alta projeção e rastro limpo e poderoso.',
-        pyramid: {
-          top: ['Bergamota', 'Toranja', 'Abacaxi Fresco'],
-          heart: ['Cedro', 'Patchouli', 'Jasmim'],
-          base: ['Musgo de Carvalho', 'Madeiras Ambaradas', 'Almíscar']
-        },
-        longevity: 94,
-        projection: 92
+        id: 'supremacy-collectors-edition',
+        name: "Supremacy Collector's Edition",
+        brand: 'Afnan',
+        subtitle: 'Afnan',
+        edition: 'gold',
+        editionLabel: 'Royal Gold',
+        image: 'imagens/supremacy-collectors-edition.jpg',
+        fullPrice: 680,
+        price5: 65,
+        price10: 120,
+        featured: false
       },
       {
-        id: 'nishane-hacivat-extrait',
-        name: 'Nishane Hacivat Extrait',
-        subtitle: 'Alta Perfumaria Istanbul',
+        id: 'rayhaan-aquatica',
+        name: 'Rayhaan Aquatica',
+        brand: 'Rayhaan',
+        subtitle: 'Rayhaan',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        gender: 'compartilhavel',
-        genderLabel: 'Compartilhável',
-        concentration: 'Extrait de Parfum • Decant',
-        family: 'Chipre Cítrico Amadeirado',
-        image: 'blacksline.jpeg',
-        price5: 79.90,
-        price10: 149.90,
-        shortNotes: 'Abacaxi Real • Toranja • Madeira Clearwood',
-        description: 'Um tributo à elegância eterna. Concentração Extrait de Parfum que ilumina a pele com cítricos nobres e um fundo amadeirado limpo de altíssima duração.',
-        pyramid: {
-          top: ['Abacaxi', 'Toranja', 'Bergamota'],
-          heart: ['Cedro', 'Patchouli', 'Jasmim'],
-          base: ['Clearwood', 'Musgo de Carvalho', 'Madeiras Secas']
-        },
-        longevity: 98,
-        projection: 94
+        image: 'imagens/rayhaan-aquatica.jpg',
+        fullPrice: 320,
+        price5: 35,
+        price10: 60,
+        featured: false
+      },
+      {
+        id: 'hawas-kobra',
+        name: 'Hawas Kobra',
+        brand: 'Rasasi',
+        subtitle: 'Rasasi',
+        edition: 'gold',
+        editionLabel: 'Royal Gold',
+        image: 'imagens/hawas-kobra.jpg',
+        fullPrice: 380,
+        price5: 40,
+        price10: 70,
+        featured: false
+      },
+      {
+        id: 'hawas-black',
+        name: 'Hawas Black',
+        brand: 'Rasasi',
+        subtitle: 'Rasasi',
+        edition: 'silver',
+        editionLabel: 'Platinum Silver',
+        image: 'imagens/hawas-black.jpg',
+        fullPrice: 380,
+        price5: 40,
+        price10: 70,
+        featured: false
+      },
+      {
+        id: 'asad-bourbon',
+        name: 'Asad Bourbon',
+        brand: 'Lattafa',
+        subtitle: 'Lattafa',
+        edition: 'gold',
+        editionLabel: 'Royal Gold',
+        image: 'imagens/asad-bourbon.jpg',
+        fullPrice: 380,
+        price5: 40,
+        price10: 70,
+        featured: true
+      },
+      {
+        id: 'attar-al-wesal',
+        name: 'Attar Al Wesal',
+        brand: 'Al Wataniah',
+        subtitle: 'Al Wataniah',
+        edition: 'silver',
+        editionLabel: 'Platinum Silver',
+        image: 'imagens/attar-al-wesal.jpg',
+        fullPrice: 280,
+        price5: 32,
+        price10: 55,
+        featured: false
       }
     ];
 
@@ -1351,22 +1306,13 @@
       activeInfographic: 'porquecomprar.jpeg'
     };
 
-    const HERO_SLIDES = [
-      {
-        perfumeId: 'hawas-black-hacivat',
-        image: 'blacksline.jpeg',
-        title: 'Hawas Black & Hacivat',
-        notes: 'Bergamota • Abacaxi & Figo • Madeiras',
-        priceLabel: 'A partir de R$ 59,90'
-      },
-      {
-        perfumeId: 'liquid-brun-althair',
-        image: 'heap perfum].jpeg',
-        title: 'Liquid Brun & Althaïr',
-        notes: 'Baunilha Bourbon • Canela • Avelã & Pralinê',
-        priceLabel: 'A partir de R$ 64,90'
-      }
-    ];
+    const HERO_SLIDES = PERFUMES_DATA.filter(p => p.featured).slice(0, 2).map(p => ({
+      perfumeId: p.id,
+      image: p.image,
+      title: p.name,
+      notes: p.subtitle,
+      priceLabel: 'A partir de ' + formatBRL(p.price5 ?? p.price10)
+    }));
 
     function formatBRL(value) {
       return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -1429,8 +1375,8 @@
 
       if (bottleBadge) {
         bottleBadge.textContent = isGold
-          ? 'Royal Gold • Decants 5ml & 10ml'
-          : 'Platinum Silver • Decants 5ml & 10ml';
+          ? 'Heap Parfum • Decants 5ml & 10ml'
+          : 'Heap Parfum • Decants 5ml & 10ml';
       }
 
       updateHeroSlide(state.heroSlideIndex);
@@ -1486,10 +1432,10 @@
       const filtered = PERFUMES_DATA.filter(p => {
         const matchesFilter =
           state.activeFilter === 'all' ||
-          p.edition === state.activeFilter ||
-          p.gender === state.activeFilter;
+          p.brand === state.activeFilter;
 
-        const searchableText = `${p.name} ${p.subtitle} ${p.shortNotes} ${p.family} ${p.pyramid.top.join(' ')} ${p.pyramid.heart.join(' ')} ${p.pyramid.base.join(' ')}`.toLowerCase();
+        const pyr = p.pyramid || { top: [], heart: [], base: [] };
+        const searchableText = `${p.name} ${p.subtitle || ''} ${p.shortNotes || ''} ${p.family || ''} ${pyr.top.join(' ')} ${pyr.heart.join(' ')} ${pyr.base.join(' ')}`.toLowerCase();
         const matchesSearch = !query || searchableText.includes(query);
 
         return matchesFilter && matchesSearch;
@@ -1512,23 +1458,24 @@
           ? 'bg-gradient-to-r from-gold-dark via-gold to-gold-light text-obsidian-950 font-bold tracking-wider'
           : 'bg-gradient-to-r from-silver-dark via-silver-light to-silver text-obsidian-950 font-bold tracking-wider';
 
-        const selectedVol = cardSelectedVolumes[perfume.id] || 5;
+        const hasBoth = !!(perfume.price5 && perfume.price10);
+        const selectedVol = (cardSelectedVolumes[perfume.id] === 10 && perfume.price10) || !perfume.price5 ? 10 : 5;
         const activePrice = selectedVol === 5 ? perfume.price5 : perfume.price10;
         const spraysHint = selectedVol === 5 ? '≈ 50 borrifadas' : '≈ 100 borrifadas';
 
         return `
           <article class="group rounded-3xl overflow-hidden flex flex-col justify-between luxury-card">
             <div>
-              <div class="relative aspect-[4/3] w-full overflow-hidden bg-obsidian-950 cursor-pointer" onclick="openPerfumeModal('${perfume.id}')">
+              <div class="relative aspect-square w-full overflow-hidden bg-obsidian-950 cursor-pointer" onclick="openPerfumeModal('${perfume.id}')">
                 <img src="${perfume.image}" alt="${perfume.name} - Heap Parfum Decant" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-900 via-transparent to-black/30"></div>
+                <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-obsidian-900/80 to-transparent pointer-events-none"></div>
                 
                 <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
                   <span class="px-2.5 py-1 rounded-full text-[10px] uppercase tracking-[0.16em] font-bold border backdrop-blur-md ${badgeClass}">
-                    ${perfume.editionLabel}
+                    ${perfume.brand}
                   </span>
                   <span class="px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider bg-obsidian-950/80 text-silver-light border border-white/10 backdrop-blur-md">
-                    ${perfume.genderLabel}
+                    ${perfume.editionLabel}
                   </span>
                 </div>
               </div>
@@ -1538,19 +1485,18 @@
                 <h3 class="font-display text-xl font-bold text-white mt-0.5 transition-colors">
                   ${perfume.name}
                 </h3>
-                <p class="text-[11px] uppercase tracking-[0.12em] ${accentText} mt-1.5">
-                  ${perfume.shortNotes}
-                </p>
+                ${perfume.fullPrice ? `<p class="text-[11px] uppercase tracking-[0.12em] ${accentText} mt-1.5">Frasco completo ${formatBRL(perfume.fullPrice)}</p>` : ''}
+                ${perfume.shortNotes ? `<p class="text-[11px] uppercase tracking-[0.12em] ${accentText} mt-1.5">${perfume.shortNotes}</p>` : ''}
 
-                <div class="mt-4 grid grid-cols-2 gap-2">
-                  <button type="button" onclick="selectCardVolume('${perfume.id}', 5)" class="py-2 px-2.5 rounded-xl border text-center transition-all ${selectedVol === 5 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/65 hover:border-white/25'}">
+                <div class="mt-4 grid ${hasBoth ? 'grid-cols-2' : 'grid-cols-1'} gap-2">
+                  ${perfume.price5 ? `<button type="button" onclick="selectCardVolume('${perfume.id}', 5)" class="py-2 px-2.5 rounded-xl border text-center transition-all ${selectedVol === 5 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/65 hover:border-white/25'}">
                     <span class="block text-xs font-bold">Decant 5 ML</span>
                     <span class="block text-[10px] opacity-80">${formatBRL(perfume.price5)}</span>
-                  </button>
-                  <button type="button" onclick="selectCardVolume('${perfume.id}', 10)" class="py-2 px-2.5 rounded-xl border text-center transition-all ${selectedVol === 10 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/65 hover:border-white/25'}">
+                  </button>` : ''}
+                  ${perfume.price10 ? `<button type="button" onclick="selectCardVolume('${perfume.id}', 10)" class="py-2 px-2.5 rounded-xl border text-center transition-all ${selectedVol === 10 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/65 hover:border-white/25'}">
                     <span class="block text-xs font-bold">Decant 10 ML</span>
                     <span class="block text-[10px] opacity-80">${formatBRL(perfume.price10)}</span>
-                  </button>
+                  </button>` : ''}
                 </div>
               </div>
             </div>
@@ -1563,7 +1509,7 @@
 
               <div class="grid grid-cols-2 gap-2">
                 <button type="button" onclick="openPerfumeModal('${perfume.id}')" class="py-2.5 px-3 rounded-xl border border-white/15 text-[11px] uppercase tracking-wider font-medium text-silver-light hover:bg-white/10 transition-all">
-                  Pirâmide
+                  Detalhes
                 </button>
                 <button type="button" onclick="addToCart('${perfume.id}', ${selectedVol})" class="py-2.5 px-3 rounded-xl ${buyBtnStyle} text-[11px] uppercase hover:brightness-110 transition-all">
                   + Sacola
@@ -1573,6 +1519,16 @@
           </article>
         `;
       }).join('');
+    }
+
+    function renderFilterButtons() {
+      const box = document.getElementById('filter-buttons');
+      if (!box) return;
+      const brands = [...new Set(PERFUMES_DATA.map(p => p.brand))];
+      box.innerHTML = [{ v: 'all', l: 'Todos (' + PERFUMES_DATA.length + ')' }, ...brands.map(b => ({ v: b, l: b }))]
+        .map(o => `<button type="button" data-filter="${o.v}" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.15em] font-semibold border border-white/15 text-silver/80 hover:text-white transition-all">${o.l}</button>`).join('');
+      box.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => applyQuickFilter(btn.dataset.filter)));
+      applyQuickFilter(state.activeFilter);
     }
 
     function applyQuickFilter(filterValue) {
@@ -1597,7 +1553,7 @@
       if (!perfume) return;
 
       currentModalPerfume = perfume;
-      currentModalVolume = cardSelectedVolumes[perfume.id] || 5;
+      currentModalVolume = (cardSelectedVolumes[perfume.id] === 10 && perfume.price10) || !perfume.price5 ? 10 : 5;
 
       const modal = document.getElementById('perfume-modal');
       renderModalContent();
@@ -1614,26 +1570,28 @@
       const accentText = isGold ? 'text-gold' : 'text-silver-light';
       const barFill = isGold ? 'bg-gradient-to-r from-gold-dark to-gold-light' : 'bg-gradient-to-r from-silver-dark to-silver-light';
       const selectedPrice = currentModalVolume === 5 ? p.price5 : p.price10;
+      const hasBothVol = !!(p.price5 && p.price10);
       const spraysCount = currentModalVolume === 5 ? '≈ 50 borrifadas (12 a 25 dias)' : '≈ 100 borrifadas (20 a 50 dias)';
 
       document.getElementById('modal-content').innerHTML = `
         <div class="md:col-span-5 flex flex-col items-center text-center bg-obsidian-900/70 rounded-2xl p-4 border border-white/10">
           <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-[0.2em] font-bold ${isGold ? 'bg-gold/15 text-gold border border-gold/30' : 'bg-silver/15 text-silver-light border border-silver/30'} mb-3">
-            ${p.editionLabel} • ${p.genderLabel}
+            ${p.brand} • ${p.editionLabel}
           </span>
           <div class="w-full aspect-square rounded-xl overflow-hidden border border-white/10">
             <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover">
           </div>
-          <p class="text-xs text-silver/70 mt-3 font-medium">${p.family}</p>
+          ${p.fullPrice ? `<p class="text-xs text-silver/70 mt-3 font-medium">Frasco completo ${formatBRL(p.fullPrice)}</p>` : ""}
         </div>
 
         <div class="md:col-span-7 space-y-5">
           <div>
-            <p class="text-[11px] uppercase tracking-[0.25em] ${accentText}">${p.subtitle} • ${p.concentration}</p>
+            <p class="text-[11px] uppercase tracking-[0.25em] ${accentText}">${p.brand || p.subtitle || ''}${p.concentration ? ' • ' + p.concentration : ''}</p>
             <h3 id="modal-perfume-title" class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">${p.name}</h3>
-            <p class="mt-2 text-xs sm:text-sm text-silver/80 leading-relaxed">${p.description}</p>
+            <p class="mt-2 text-xs sm:text-sm text-silver/80 leading-relaxed">${p.description || 'Decant exclusivo Heap Parfum: frasco de vidro cristalino com borrifador de alta precisão e rótulo oficial. Mais que perfume, uma assinatura.'}</p>
           </div>
 
+          ${p.pyramid ? `
           <div class="space-y-2.5 bg-obsidian-900/80 p-4 rounded-2xl border border-white/10">
             <h4 class="font-display text-xs uppercase tracking-[0.2em] text-white border-b border-white/10 pb-2">Pirâmide Olfativa</h4>
             <div>
@@ -1650,6 +1608,7 @@
             </div>
           </div>
 
+          ${p.longevity ? `
           <div class="grid grid-cols-2 gap-4">
             <div>
               <div class="flex justify-between text-[11px] text-silver/75 mb-1">
@@ -1671,18 +1630,21 @@
             </div>
           </div>
 
+          ` : ''}
+          ` : ''}
+
           <div>
             <div class="flex items-center justify-between mb-2">
-              <span class="text-[11px] uppercase tracking-widest text-silver/70">Selecione o Tamanho do Decant:</span>
+              <span class="text-[11px] uppercase tracking-widest text-silver/70">${hasBothVol ? 'Selecione o Tamanho do Decant:' : 'Tamanho do Decant:'}</span>
               <span class="text-[11px] ${accentText}">${spraysCount}</span>
             </div>
-            <div class="grid grid-cols-2 gap-3">
-              <button type="button" onclick="selectModalVolume(5)" class="py-2.5 px-4 rounded-xl border text-xs font-semibold transition-all ${currentModalVolume === 5 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/70 hover:border-white/30'}">
+            <div class="grid ${hasBothVol ? 'grid-cols-2' : 'grid-cols-1'} gap-3">
+              ${p.price5 ? `<button type="button" onclick="selectModalVolume(5)" class="py-2.5 px-4 rounded-xl border text-xs font-semibold transition-all ${currentModalVolume === 5 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/70 hover:border-white/30'}">
                 Decant 5 ML — ${formatBRL(p.price5)}
-              </button>
-              <button type="button" onclick="selectModalVolume(10)" class="py-2.5 px-4 rounded-xl border text-xs font-semibold transition-all ${currentModalVolume === 10 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/70 hover:border-white/30'}">
+              </button>` : ''}
+              ${p.price10 ? `<button type="button" onclick="selectModalVolume(10)" class="py-2.5 px-4 rounded-xl border text-xs font-semibold transition-all ${currentModalVolume === 10 ? (isGold ? 'border-gold bg-gold/15 text-white' : 'border-silver-light bg-silver/15 text-white') : 'border-white/10 text-silver/70 hover:border-white/30'}">
                 Decant 10 ML — ${formatBRL(p.price10)}
-              </button>
+              </button>` : ''}
             </div>
           </div>
 
@@ -1860,18 +1822,15 @@
 
     function renderQuizRecommendation() {
       const { occasion, edition, volume } = state.quizAnswers;
-      const recVol = parseInt(volume, 10) || 5;
+      const recVol = (parseInt(volume, 10) === 10 && PERFUMES_DATA.some(p => p.price10)) ? 10 : 5;
 
-      let match = PERFUMES_DATA[0];
-      if (occasion === 'intimista' || edition === 'gold') {
-        match = PERFUMES_DATA.find(p => p.id === 'liquid-brun-althair') || PERFUMES_DATA[1];
-      } else if (edition === 'silver') {
-        match = PERFUMES_DATA.find(p => p.id === 'cdni-creed-aventus') || PERFUMES_DATA[2];
-      }
+      const wanted = (occasion === 'intimista' || edition === 'gold') ? 'gold' : (edition === 'silver' ? 'silver' : null);
+      let match = (wanted && PERFUMES_DATA.find(p => p.edition === wanted)) || PERFUMES_DATA[0];
 
       const isGold = match.edition === 'gold';
       const accent = isGold ? 'text-gold' : 'text-silver-light';
-      const recPrice = recVol === 5 ? match.price5 : match.price10;
+      const recVolFinal = (recVol === 10 && !match.price10) ? 5 : recVol;
+      const recPrice = recVolFinal === 5 ? match.price5 : match.price10;
 
       document.getElementById('quiz-result').innerHTML = `
         <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
@@ -1883,16 +1842,16 @@
           </div>
           <div class="md:col-span-7 text-center md:text-left space-y-4">
             <span class="inline-block px-3 py-1 rounded-full text-[10px] uppercase tracking-widest font-bold ${isGold ? 'bg-gold/15 text-gold border border-gold/30' : 'bg-silver/15 text-silver-light border border-silver/30'}">
-              ${match.editionLabel} • Decant ${recVol} ML
+              ${match.editionLabel} • Decant ${recVolFinal} ML
             </span>
             <h3 class="font-display text-3xl font-bold text-white">${match.name}</h3>
-            <p class="text-xs uppercase tracking-[0.16em] ${accent}">${match.shortNotes}</p>
-            <p class="text-sm text-silver/80 leading-relaxed">${match.description}</p>
-            <p class="font-display text-2xl font-bold text-white">${formatBRL(recPrice)} <span class="text-xs font-sans font-normal text-silver/60">(Decant ${recVol}ml • ≈${recVol * 10} borrifadas)</span></p>
+            <p class="text-xs uppercase tracking-[0.16em] ${accent}">${match.shortNotes || match.subtitle || ''}</p>
+            ${match.description ? `<p class="text-sm text-silver/80 leading-relaxed">${match.description}</p>` : ''}
+            <p class="font-display text-2xl font-bold text-white">${formatBRL(recPrice)} <span class="text-xs font-sans font-normal text-silver/60">(Decant ${recVolFinal}ml • ≈${recVolFinal * 10} borrifadas)</span></p>
             
             <div class="pt-2 flex flex-col sm:flex-row gap-3">
-              <button type="button" onclick="addToCart('${match.id}', ${recVol})" class="py-3.5 px-6 rounded-xl btn-theme-primary text-xs uppercase">
-                Adicionar Decant ${recVol}ml
+              <button type="button" onclick="addToCart('${match.id}', ${recVolFinal})" class="py-3.5 px-6 rounded-xl btn-theme-primary text-xs uppercase">
+                Adicionar Decant ${recVolFinal}ml
               </button>
               <button type="button" onclick="openPerfumeModal('${match.id}')" class="py-3.5 px-5 rounded-xl border border-white/15 text-xs uppercase tracking-widest text-silver-light hover:bg-white/5">
                 Ver Pirâmide
@@ -1928,6 +1887,7 @@
       if (!perfume) return;
 
       const price = volume === 5 ? perfume.price5 : perfume.price10;
+      if (!price) return;
       const existingIndex = state.cart.findIndex(item => item.id === perfumeId && item.volume === volume);
 
       if (existingIndex > -1) {
@@ -2028,7 +1988,7 @@
         const isGold = item.edition === 'gold';
         return `
           <div class="p-3.5 rounded-2xl bg-obsidian-850 border ${isGold ? 'border-gold/25' : 'border-silver/25'} flex items-center justify-between gap-3">
-            <img src="${item.image || 'blacksline.jpeg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
+            <img src="${item.image || 'imagens/asad-bourbon.jpg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
             <div class="min-w-0 flex-1">
               <span class="text-[9px] uppercase tracking-widest font-bold ${isGold ? 'text-gold' : 'text-silver-light'}">
                 Decant ${item.volume}ml • ${item.editionLabel}
@@ -2124,9 +2084,7 @@
         spraySlider.addEventListener('input', (e) => updateSprayCalculator(e.target.value));
       }
 
-      document.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.addEventListener('click', () => applyQuickFilter(btn.dataset.filter));
-      });
+      renderFilterButtons();
 
       const catalogSearch = document.getElementById('catalog-search');
       const navbarSearch = document.getElementById('navbar-search-input');
