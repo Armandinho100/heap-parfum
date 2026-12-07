@@ -542,7 +542,7 @@
 
               <!-- Moldura Cinematográfica da Imagem Real -->
               <div class="relative rounded-2xl overflow-hidden border border-white/15 aspect-square bg-obsidian-950 group">
-                <img id="hero-campaign-image" src="imagens/club-de-nuit-intense-man.jpg" alt="Club de Nuit Intense Man Armaf - Decant Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
+                <img id="hero-campaign-image" src="club-de-nuit-intense-man.jpg" alt="Club de Nuit Intense Man Armaf - Decant Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
                 <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-obsidian-950 via-obsidian-950/75 to-transparent pointer-events-none"></div>
                 
                 <!-- Selo Flutuante sobre a Foto -->
@@ -1182,7 +1182,7 @@
      * CATÁLOGO OFICIAL HEAP PARFUM (DECANTS 5ML & 10ML)
      */
     const PERFUMES_DATA = [
-      /* Para adicionar um perfume: copie um bloco, mude os dados e coloque a foto em imagens/.
+      /* Para adicionar um perfume: copie um bloco, mude os dados e coloque a foto na mesma pasta do index.
          brand = marca (vira filtro automático) | edition: 'gold' ou 'silver' (cor de destaque do card)
          fullPrice = frasco completo | price5 / price10 = decants (10 ml opcional: use null)
          featured: true = aparece no destaque da página inicial (máx. 2)
@@ -1194,7 +1194,7 @@
         subtitle: 'Armaf',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'imagens/club-de-nuit-intense-man.jpg',
+        image: 'club-de-nuit-intense-man.jpg',
         fullPrice: 320,
         price5: 35,
         price10: 60,
@@ -1207,7 +1207,7 @@
         subtitle: 'French Avenue',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'imagens/liquid-brun.jpg',
+        image: 'liquid-brun.jpg',
         fullPrice: 420,
         price5: 45,
         price10: 75,
@@ -1220,7 +1220,7 @@
         subtitle: 'Afnan',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'imagens/supremacy-collectors-edition.jpg',
+        image: 'supremacy-collectors-edition.jpg',
         fullPrice: 680,
         price5: 65,
         price10: 120,
@@ -1233,7 +1233,7 @@
         subtitle: 'Rayhaan',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'imagens/rayhaan-aquatica.jpg',
+        image: 'rayhaan-aquatica.jpg',
         fullPrice: 320,
         price5: 35,
         price10: 60,
@@ -1246,7 +1246,7 @@
         subtitle: 'Rasasi',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'imagens/hawas-kobra.jpg',
+        image: 'hawas-kobra.jpg',
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1259,7 +1259,7 @@
         subtitle: 'Rasasi',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'imagens/hawas-black.jpg',
+        image: 'hawas-black.jpg',
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1272,7 +1272,7 @@
         subtitle: 'Lattafa',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'imagens/asad-bourbon.jpg',
+        image: 'asad-bourbon.jpg',
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1285,7 +1285,7 @@
         subtitle: 'Al Wataniah',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'imagens/attar-al-wesal.jpg',
+        image: 'attar-al-wesal.jpg',
         fullPrice: 280,
         price5: 32,
         price10: 55,
@@ -1988,7 +1988,7 @@
         const isGold = item.edition === 'gold';
         return `
           <div class="p-3.5 rounded-2xl bg-obsidian-850 border ${isGold ? 'border-gold/25' : 'border-silver/25'} flex items-center justify-between gap-3">
-            <img src="${item.image || 'imagens/asad-bourbon.jpg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
+            <img src="${item.image || 'asad-bourbon.jpg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
             <div class="min-w-0 flex-1">
               <span class="text-[9px] uppercase tracking-widest font-bold ${isGold ? 'text-gold' : 'text-silver-light'}">
                 Decant ${item.volume}ml • ${item.editionLabel}
