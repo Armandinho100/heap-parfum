@@ -1188,13 +1188,13 @@
          featured: true = aparece no destaque da página inicial (máx. 2)
          Opcionais: description, shortNotes, family, pyramid {top,heart,base}, longevity, projection */
       {
-        id: 'club de nuit intense man',
+        id: 'club-de-nuit-intense-man',
         name: 'Club de Nuit Intense Man',
         brand: 'Armaf',
         subtitle: 'Armaf',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        imgNames: ['club de nuit intense man', 'club_de_nuit_intense_man', '1796645121447_club_de_nuit_intense_man'],
+        imgNames: ['club de nuit intense man', 'club-de-nuit-intense-man', 'club_de_nuit_intense_man', '1796645121447_club_de_nuit_intense_man'],
         image: 'club de nuit intense man.jpeg',
         fullPrice: 320,
         price5: 35,
@@ -1202,27 +1202,27 @@
         featured: true
       },
       {
-        id: 'liquid brun',
+        id: 'liquid-brun',
         name: 'Liquid Brun',
         brand: 'French Avenue',
         subtitle: 'French Avenue',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        imgNames: ['liquid brun', 'liquid brun french avenue', 'liquid brun', '1796645121446_asad_bourbon'],
-        image: 'liquid brun.jpeg',
+        imgNames: ['liquid brun french avenue', 'liquid-brun', 'liquid_brun_french_avenue', 'liquid_brun', '1796645121446_asad_bourbon'],
+        image: 'liquid brun french avenue.jpeg',
         fullPrice: 420,
         price5: 45,
         price10: 75,
         featured: false
       },
       {
-        id: 'supremacy collectors edition',
+        id: 'supremacy-collectors-edition',
         name: "Supremacy Collector's Edition",
         brand: 'Afnan',
         subtitle: 'Afnan',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        imgNames: ['supremacy collectors edition', 'supremacy collectors edition frasco', '1796645121447_supremacy_collectors_edition_frasco'],
+        imgNames: ['supremacy collectors edition', 'supremacy-collectors-edition', 'supremacy_collectors_edition_frasco', '1796645121447_supremacy_collectors_edition_frasco'],
         image: 'supremacy collectors edition.jpeg',
         fullPrice: 680,
         price5: 65,
@@ -1230,13 +1230,13 @@
         featured: false
       },
       {
-        id: 'rayhaan aquatica',
+        id: 'rayhaan-aquatica',
         name: 'Rayhaan Aquatica',
         brand: 'Rayhaan',
         subtitle: 'Rayhaan',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        imgNames: ['rayhaan aquatica', 'rayhaan aquatica', '1796645121447_rayhaan_aquatica'],
+        imgNames: ['rayhaan aquatica', 'rayhaan-aquatica', 'rayhaan_aquatica', '1796645121447_rayhaan_aquatica'],
         image: 'rayhaan aquatica.jpeg',
         fullPrice: 320,
         price5: 35,
@@ -1244,13 +1244,13 @@
         featured: false
       },
       {
-        id: 'hawas kobra',
+        id: 'hawas-kobra',
         name: 'Hawas Kobra',
         brand: 'Rasasi',
         subtitle: 'Rasasi',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        imgNames: ['hawas kobra', 'hawas_kobra', '1796645121447_hawas_kobra'],
+        imgNames: ['hawas kobra', 'hawas-kobra', 'hawas_kobra', '1796645121447_hawas_kobra'],
         image: 'hawas kobra.jpeg',
         fullPrice: 380,
         price5: 40,
@@ -1258,13 +1258,13 @@
         featured: false
       },
       {
-        id: 'hawas black',
+        id: 'hawas-black',
         name: 'Hawas Black',
         brand: 'Rasasi',
         subtitle: 'Rasasi',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        imgNames: ['hawas black', 'hawas_black', '1796645121447_hawas_black'],
+        imgNames: ['hawas black', 'hawas-black', 'hawas_black', '1796645121447_hawas_black'],
         image: 'hawas black.jpeg',
         fullPrice: 380,
         price5: 40,
@@ -1272,27 +1272,27 @@
         featured: false
       },
       {
-        id: 'asad bourbon',
+        id: 'asad-bourbon',
         name: 'Asad Bourbon',
         brand: 'Lattafa',
         subtitle: 'Lattafa',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        imgNames: ['asad bourbon', 'asad_bourbon_lattafa'],
-        image: 'asad bourbon.jpeg',
+        imgNames: ['asad bourbon lattafa', 'asad-bourbon', 'asad_bourbon_lattafa'],
+        image: 'asad bourbon lattafa.jpeg',
         fullPrice: 380,
         price5: 40,
         price10: 70,
         featured: true
       },
       {
-        id: 'attar al wesal',
+        id: 'attar-al-wesal',
         name: 'Attar Al Wesal',
         brand: 'Al Wataniah',
         subtitle: 'Al Wataniah',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        imgNames: ['attar-al-wesal', 'attar_al_wesal', '1796645121447_attar_al_wesal'],
+        imgNames: ['attar al wesal', 'attar-al-wesal', 'attar_al_wesal', '1796645121447_attar_al_wesal'],
         image: 'attar al wesal.jpeg',
         fullPrice: 280,
         price5: 32,
@@ -2013,7 +2013,7 @@
         const isGold = item.edition === 'gold';
         return `
           <div class="p-3.5 rounded-2xl bg-obsidian-850 border ${isGold ? 'border-gold/25' : 'border-silver/25'} flex items-center justify-between gap-3">
-            <img src="${item.image || 'asad-bourbon.jpg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
+            <img src="${item.image || 'asad bourbon lattafa.jpeg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
             <div class="min-w-0 flex-1">
               <span class="text-[9px] uppercase tracking-widest font-bold ${isGold ? 'text-gold' : 'text-silver-light'}">
                 Decant ${item.volume}ml • ${item.editionLabel}
