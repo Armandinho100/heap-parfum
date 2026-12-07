@@ -542,7 +542,7 @@
 
               <!-- Moldura Cinematográfica da Imagem Real -->
               <div class="relative rounded-2xl overflow-hidden border border-white/15 aspect-square bg-obsidian-950 group">
-                <img id="hero-campaign-image" src="club_de_nuit_intense_man.jpeg" alt="Club de Nuit Intense Man Armaf - Decant Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
+                <img id="hero-campaign-image" src="club-de-nuit-intense-man.jpg" alt="Club de Nuit Intense Man Armaf - Decant Heap Parfum" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
                 <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-obsidian-950 via-obsidian-950/75 to-transparent pointer-events-none"></div>
                 
                 <!-- Selo Flutuante sobre a Foto -->
@@ -1194,8 +1194,8 @@
         subtitle: 'Armaf',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'club_de_nuit_intense_man.jpeg',
-        imageAlts: ['1796645121447_club_de_nuit_intense_man.jpeg', 'club-de-nuit-intense-man.jpg'],
+        imgNames: ['club-de-nuit-intense-man', 'club_de_nuit_intense_man', '1796645121447_club_de_nuit_intense_man'],
+        image: 'club-de-nuit-intense-man.jpg',
         fullPrice: 320,
         price5: 35,
         price10: 60,
@@ -1208,8 +1208,8 @@
         subtitle: 'French Avenue',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'liquid_brun_french_avenue.jpeg',
-        imageAlts: ['1796645121446_asad_bourbon.jpeg', 'liquid_brun.jpeg', 'liquid-brun.jpg'],
+        imgNames: ['liquid-brun', 'liquid_brun_french_avenue', 'liquid_brun', '1796645121446_asad_bourbon'],
+        image: 'liquid-brun.jpg',
         fullPrice: 420,
         price5: 45,
         price10: 75,
@@ -1222,8 +1222,8 @@
         subtitle: 'Afnan',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'supremacy_collectors_edition_frasco.jpeg',
-        imageAlts: ['1796645121447_supremacy_collectors_edition_frasco.jpeg', 'supremacy-collectors-edition.jpg'],
+        imgNames: ['supremacy-collectors-edition', 'supremacy_collectors_edition_frasco', '1796645121447_supremacy_collectors_edition_frasco'],
+        image: 'supremacy-collectors-edition.jpg',
         fullPrice: 680,
         price5: 65,
         price10: 120,
@@ -1236,8 +1236,8 @@
         subtitle: 'Rayhaan',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'rayhaan_aquatica.jpeg',
-        imageAlts: ['1796645121447_rayhaan_aquatica.jpeg', 'rayhaan-aquatica.jpg'],
+        imgNames: ['rayhaan-aquatica', 'rayhaan_aquatica', '1796645121447_rayhaan_aquatica'],
+        image: 'rayhaan-aquatica.jpg',
         fullPrice: 320,
         price5: 35,
         price10: 60,
@@ -1250,8 +1250,8 @@
         subtitle: 'Rasasi',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'hawas_kobra.jpeg',
-        imageAlts: ['1796645121447_hawas_kobra.jpeg', 'hawas-kobra.jpg'],
+        imgNames: ['hawas-kobra', 'hawas_kobra', '1796645121447_hawas_kobra'],
+        image: 'hawas-kobra.jpg',
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1264,8 +1264,8 @@
         subtitle: 'Rasasi',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'hawas_black.jpeg',
-        imageAlts: ['1796645121447_hawas_black.jpeg', 'hawas-black.jpg'],
+        imgNames: ['hawas-black', 'hawas_black', '1796645121447_hawas_black'],
+        image: 'hawas-black.jpg',
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1278,8 +1278,8 @@
         subtitle: 'Lattafa',
         edition: 'gold',
         editionLabel: 'Royal Gold',
-        image: 'asad_bourbon_lattafa.jpeg',
-        imageAlts: ['asad-bourbon.jpg'],
+        imgNames: ['asad-bourbon', 'asad_bourbon_lattafa'],
+        image: 'asad-bourbon.jpg',
         fullPrice: 380,
         price5: 40,
         price10: 70,
@@ -1292,8 +1292,8 @@
         subtitle: 'Al Wataniah',
         edition: 'silver',
         editionLabel: 'Platinum Silver',
-        image: 'attar_al_wesal.jpeg',
-        imageAlts: ['1796645121447_attar_al_wesal.jpeg', 'attar-al-wesal.jpg'],
+        imgNames: ['attar-al-wesal', 'attar_al_wesal', '1796645121447_attar_al_wesal'],
+        image: 'attar-al-wesal.jpg',
         fullPrice: 280,
         price5: 32,
         price10: 55,
@@ -1322,16 +1322,21 @@
       priceLabel: 'A partir de ' + formatBRL(p.price5 ?? p.price10)
     }));
 
-    /* Tenta nomes alternativos de arquivo quando uma foto não carrega */
+    /* Se uma foto não carrega, tenta outras combinações de pasta, nome e extensão */
+    function imageCandidates(p) {
+      const out = [];
+      (p.imgNames || []).forEach(n => ['', 'imagens/'].forEach(dir => ['.jpg', '.jpeg', '.png', '.webp'].forEach(ext => out.push(dir + n + ext))));
+      return out;
+    }
     document.addEventListener('error', (e) => {
       const el = e.target;
       if (!el || el.tagName !== 'IMG') return;
-      const file = decodeURIComponent((el.getAttribute('src') || '').split('/').pop());
-      const p = PERFUMES_DATA.find(x => x.image === file || (x.imageAlts || []).includes(file));
-      if (!p) return;
-      const all = [p.image, ...(p.imageAlts || [])];
-      const next = all[all.indexOf(file) + 1];
-      if (next) el.src = next;
+      const src = decodeURIComponent(el.getAttribute('src') || '');
+      for (const p of PERFUMES_DATA) {
+        const list = imageCandidates(p);
+        const i = list.indexOf(src);
+        if (i >= 0) { if (list[i + 1]) el.src = list[i + 1]; return; }
+      }
     }, true);
 
     function formatBRL(value) {
@@ -2008,7 +2013,7 @@
         const isGold = item.edition === 'gold';
         return `
           <div class="p-3.5 rounded-2xl bg-obsidian-850 border ${isGold ? 'border-gold/25' : 'border-silver/25'} flex items-center justify-between gap-3">
-            <img src="${item.image || 'asad_bourbon_lattafa.jpeg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
+            <img src="${item.image || 'asad-bourbon.jpg'}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover border border-white/10 shrink-0">
             <div class="min-w-0 flex-1">
               <span class="text-[9px] uppercase tracking-widest font-bold ${isGold ? 'text-gold' : 'text-silver-light'}">
                 Decant ${item.volume}ml • ${item.editionLabel}
